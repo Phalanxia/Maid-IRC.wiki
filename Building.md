@@ -1,4 +1,4 @@
-Don't feel like building? Prebuilt versions are available [here](https://github.com/Phalanxia/Maid-IRC/releases). Prebuilds are intended for production environments only and don't include files not necessary in production.
+Don't feel like building? Prebuilt versions are available [here](https://github.com/Phalanxia/Maid-IRC/releases). Prebuilds are intended for production environments only and don't include unnecessary files.
 
 ### Prerequisites
 
@@ -34,14 +34,9 @@ Set the working directory to the freshly obtained copy and install the nodejs de
 $ cd Maid-IRC; npm install
 ```
 
-Compile .less files:
+Build Maid-IRC:
 ```bash
-$ grunt build:css
-```
-
-Compile public JavaScript with babel:
-```bash
-$ grunt build:js
+$ grunt build
 ```
 
 ##### Optional:
